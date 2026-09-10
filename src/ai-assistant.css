@@ -1,0 +1,411 @@
+/*
+ * INSS IA — camada isolada.
+ * Não usa as classes genéricas fixed/inset-0/aside/header porque o projeto possui
+ * correções globais para outros modais e para o menu lateral. Isso evita que o
+ * backdrop fique acima do painel e bloqueie todos os cliques.
+ */
+
+.inss-ai-trigger {
+  position: fixed !important;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 100000 !important;
+  display: inline-flex;
+  height: 54px;
+  min-width: 76px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  overflow: hidden !important;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-radius: 18px;
+  padding: 0 15px;
+  color: #fff;
+  background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 58%, #4f46e5 100%);
+  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.3), 0 7px 18px rgba(37, 99, 235, 0.24) !important;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: -0.015em;
+  line-height: 1;
+  isolation: isolate;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.inss-ai-trigger:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 22px 50px rgba(15, 23, 42, 0.34), 0 9px 22px rgba(37, 99, 235, 0.28) !important;
+}
+
+.inss-ai-trigger:active {
+  transform: translateY(0) scale(0.98) !important;
+}
+
+.inss-ai-trigger-icon {
+  position: relative;
+  display: inline-flex;
+  width: 25px;
+  height: 25px;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.inss-ai-trigger-status {
+  position: absolute;
+  right: -2px;
+  top: -2px;
+  width: 8px;
+  height: 8px;
+  border: 2px solid #1d4ed8;
+  border-radius: 999px;
+  background: #34d399;
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.18);
+}
+
+.inss-ai-trigger-short { display: inline; }
+.inss-ai-trigger-long { display: none; }
+
+.inss-ai-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 100010;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  pointer-events: none;
+  isolation: isolate;
+}
+
+.inss-ai-backdrop {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: rgba(2, 6, 23, 0.54);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  pointer-events: auto !important;
+  cursor: default;
+  transform: none !important;
+}
+
+.inss-ai-panel {
+  position: absolute !important;
+  inset: 0 0 0 auto !important;
+  z-index: 2 !important;
+  display: grid;
+  width: min(520px, 100vw) !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+  min-height: 0 !important;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  overflow: hidden !important;
+  border: 0;
+  border-left: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 0;
+  color: #0f172a;
+  background: #f8fafc !important;
+  box-shadow: -24px 0 70px rgba(2, 6, 23, 0.3) !important;
+  pointer-events: auto !important;
+  isolation: isolate;
+  overscroll-behavior: contain;
+}
+
+.inss-ai-header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  min-height: 88px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: calc(17px + env(safe-area-inset-top)) 18px 17px;
+  color: #fff;
+  background: linear-gradient(135deg, #07111f 0%, #0f2b66 58%, #3730a3 100%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18) !important;
+}
+
+.inss-ai-logo {
+  display: inline-flex;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 16px;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  box-shadow: 0 12px 25px rgba(37, 99, 235, 0.34);
+}
+
+.inss-ai-eyebrow {
+  margin: 0;
+  color: #93c5fd;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.2em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+
+.inss-ai-header-actions {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.inss-ai-clear {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  padding: 0 12px;
+  color: #dbeafe;
+  background: rgba(255, 255, 255, 0.09);
+  font-size: 11px;
+  font-weight: 900;
+  box-shadow: none !important;
+  touch-action: manipulation;
+}
+
+.inss-ai-clear:hover:not(:disabled) {
+  color: #fff;
+  background: rgba(244, 63, 94, 0.22);
+  border-color: rgba(251, 113, 133, 0.32);
+}
+
+.inss-ai-clear:disabled {
+  opacity: .38 !important;
+}
+
+.inss-ai-close {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  color: #e2e8f0;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: none !important;
+  touch-action: manipulation;
+}
+
+.inss-ai-close:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.inss-ai-actions {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.26);
+  padding: 12px 14px 10px;
+  background: rgba(255, 255, 255, 0.96) !important;
+}
+
+.inss-ai-actions > div {
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+}
+
+.inss-ai-action-button {
+  display: inline-flex;
+  min-height: 39px;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #dbe3ef;
+  border-radius: 14px;
+  padding: 8px 11px;
+  color: #334155;
+  background: #f8fafc !important;
+  box-shadow: none !important;
+  font-size: 11px;
+  font-weight: 900;
+  white-space: nowrap;
+  touch-action: manipulation;
+}
+
+.inss-ai-action-button:hover:not(:disabled) {
+  border-color: #bfdbfe;
+  color: #1d4ed8;
+  background: #eff6ff !important;
+}
+
+.inss-ai-messages {
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 18px 14px 24px;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(37, 99, 235, 0.08), transparent 22rem),
+    #f8fafc !important;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.inss-ai-footer {
+  position: relative;
+  z-index: 2;
+  border-top: 1px solid rgba(148, 163, 184, 0.28);
+  padding: 12px 14px calc(12px + env(safe-area-inset-bottom));
+  background: rgba(255, 255, 255, 0.98) !important;
+  box-shadow: 0 -12px 35px rgba(15, 23, 42, 0.07) !important;
+}
+
+.inss-ai-input {
+  min-height: 54px;
+  max-height: 132px;
+  flex: 1 1 auto;
+  resize: none;
+  border: 1px solid #dbe3ef !important;
+  border-radius: 16px;
+  padding: 11px 13px;
+  color: #1e293b;
+  background: #f8fafc !important;
+  box-shadow: none !important;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+  outline: none;
+}
+
+.inss-ai-input:focus {
+  border-color: #93c5fd !important;
+  background: #fff !important;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.11) !important;
+}
+
+.inss-ai-send {
+  display: inline-flex;
+  width: 54px;
+  height: 54px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 16px;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #4f46e5) !important;
+  box-shadow: 0 13px 28px rgba(37, 99, 235, 0.28) !important;
+  touch-action: manipulation;
+}
+
+.inss-ai-send:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.inss-ai-send:disabled {
+  opacity: 0.42 !important;
+  box-shadow: none !important;
+}
+
+@media (min-width: 640px) {
+  .inss-ai-trigger {
+    right: max(24px, env(safe-area-inset-right));
+    bottom: max(24px, env(safe-area-inset-bottom));
+    min-width: 128px;
+    padding: 0 18px;
+  }
+
+  .inss-ai-trigger-short { display: none; }
+  .inss-ai-trigger-long { display: inline; }
+
+  .inss-ai-panel {
+    top: 12px !important;
+    right: 12px !important;
+    bottom: 12px !important;
+    left: auto !important;
+    width: min(510px, calc(100vw - 24px)) !important;
+    height: auto !important;
+    max-height: calc(100dvh - 24px);
+    border: 1px solid rgba(148, 163, 184, 0.3);
+    border-radius: 26px;
+  }
+
+  .inss-ai-header {
+    min-height: 92px;
+    padding: 18px 20px;
+  }
+
+  .inss-ai-actions {
+    padding: 13px 18px 11px;
+  }
+
+  .inss-ai-messages {
+    padding: 20px 18px 28px;
+  }
+
+  .inss-ai-footer {
+    padding: 14px 18px 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .inss-ai-header {
+    min-height: 82px;
+    padding-left: 14px;
+    padding-right: 12px;
+  }
+
+  .inss-ai-logo {
+    width: 43px;
+    height: 43px;
+    border-radius: 14px;
+  }
+
+  .inss-ai-clear {
+    width: 42px;
+    padding: 0;
+  }
+
+  .inss-ai-clear span { display: none; }
+
+  .inss-ai-close {
+    width: 40px;
+    height: 40px;
+  }
+
+  .inss-ai-actions {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .inss-ai-messages {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .inss-ai-footer {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .inss-ai-trigger,
+  .inss-ai-panel,
+  .inss-ai-backdrop {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "INSS — Técnico do Seguro Social",
+  "short_name": "INSS Estudo",
+  "description": "Preparação para Técnico do Seguro Social: questões, simulados e revisões.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

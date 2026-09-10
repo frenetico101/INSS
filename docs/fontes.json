@@ -1,0 +1,317 @@
+[
+  {
+    "id": "EDITAL",
+    "title": "INSS — Edital de abertura 2022, Técnico do Seguro Social",
+    "url": "https://cdn.cebraspe.org.br/concursos/inss_22/arquivos/ED_1_INSS_22_ABERTURA.PDF",
+    "kind": "Edital histórico",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "CF",
+    "title": "Constituição Federal de 1988",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "EC103",
+    "title": "Emenda Constitucional 103/2019",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L8212",
+    "title": "Lei 8.212/1991",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L8213",
+    "title": "Lei 8.213/1991",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L8112",
+    "title": "Lei 8.112/1990",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "RPS",
+    "title": "Decreto 3.048/1999 — Regulamento da Previdência Social",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "LOAS",
+    "title": "Lei 8.742/1993 — LOAS",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8742.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "LC142",
+    "title": "Lei Complementar 142/2013",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp142.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L7070",
+    "title": "Lei 7.070/1982 — talidomida",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/1980-1988/l7070.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L7986",
+    "title": "Lei 7986 — seringueiros",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7986.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L8059",
+    "title": "Lei 8059 — ex-combatentes",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8059.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L9422",
+    "title": "Lei 9422 — Caruaru",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9422.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L9425",
+    "title": "Lei 9425 — césio-137",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9425.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L9784",
+    "title": "Lei 9784 — processo administrativo",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L8429",
+    "title": "Lei 8429 — improbidade administrativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L9796",
+    "title": "Lei 9796 — compensação previdenciária",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9796.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L10559",
+    "title": "Lei 10.559/2002 — anistiado político",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10559.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L11520",
+    "title": "Lei 11.520/2007 — hanseníase, texto atualizado",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11520.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L15156",
+    "title": "Lei 15.156/2025 — síndrome congênita do vírus Zika",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15156.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "MATERNIDADE",
+    "title": "INSS — salário-maternidade: carência dispensada, qualidade mantida",
+    "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/salario-maternidade/salario-maternidade",
+    "kind": "Orientação oficial atualizada",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "CP",
+    "title": "Código Penal — arts. 168-A e 337-A",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "RFB",
+    "title": "Lei 11.457/2007 — administração tributária federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11457.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "DEFESO",
+    "title": "MTE — seguro-desemprego do pescador artesanal",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/seguro-desemprego-do-pescador-artesanal",
+    "kind": "Orientação oficial atualizada",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L10779",
+    "title": "Lei 10.779/2003 — seguro-defeso",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.779.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "IN128",
+    "title": "INSS — Instrução Normativa 128/2022 e alterações",
+    "url": "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/instrucao-normativa/2022",
+    "kind": "Normas administrativas",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "IN2026",
+    "title": "INSS — alterações normativas de 2026",
+    "url": "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/instrucao-normativa/2026",
+    "kind": "Normas administrativas",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "HISTORIA",
+    "title": "INSS — história da Previdência Social",
+    "url": "https://www.gov.br/inss/pt-br/acesso-a-informacao/institucional/institucional",
+    "kind": "História institucional",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "ATENDIMENTO",
+    "title": "Lei 13.460/2017 — direitos do usuário de serviços públicos",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "NR17",
+    "title": "MTE — Norma Regulamentadora 17: Ergonomia",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/norma-regulamentadora-no-17-nr-17",
+    "kind": "Norma técnica",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "D1171",
+    "title": "Decreto 1.171/1994 — Ética do servidor",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "D6029",
+    "title": "Decreto 6.029/2007 — Sistema de Gestão da Ética",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6029.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "DL200",
+    "title": "Decreto-Lei 200/1967 — administração federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "CTN",
+    "title": "Código Tributário Nacional — poder de polícia",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L8987",
+    "title": "Lei 8.987/1995 — serviços públicos",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "L4717",
+    "title": "Lei 4.717/1965 — elementos do ato administrativo",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "PORTUGUES",
+    "title": "Programa de Português do edital de 2022; exemplos e análises autorais",
+    "url": "https://cdn.cebraspe.org.br/concursos/inss_22/arquivos/ED_1_INSS_22_ABERTURA.PDF",
+    "kind": "Escopo e análise linguística autoral",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "CERT",
+    "title": "CERT.br — Cartilha de Segurança para Internet e fascículos",
+    "url": "https://cartilha.cert.br/fasciculos/",
+    "kind": "Documentação técnica",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "LIBRE",
+    "title": "LibreOffice — Ajuda oficial em português",
+    "url": "https://help.libreoffice.org/latest/pt-BR/text/shared/main0108.html",
+    "kind": "Documentação técnica",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "MS",
+    "title": "Microsoft — atalhos de teclado no Windows",
+    "url": "https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows",
+    "kind": "Documentação técnica",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "RLM",
+    "title": "Programa de raciocínio lógico de 2022; demonstrações matemáticas autorais",
+    "url": "https://cdn.cebraspe.org.br/concursos/inss_22/arquivos/ED_1_INSS_22_ABERTURA.PDF",
+    "kind": "Escopo e demonstração autoral",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "MPS15",
+    "title": "Ministério da Previdência — gestação de alto risco, atualização de 2026",
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/agosto/gestacao-de-alto-risco-e-incluida-na-lista-de-doencas-que-garantem-beneficios-previdenciarios-sem-a-exigencia-de-carencia-minima",
+    "kind": "Orientação oficial atualizada",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "LC150",
+    "title": "LC 150/2015 — trabalho doméstico",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp150.htm",
+    "kind": "Legislação federal",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "MANUAL",
+    "title": "Manual de Redação da Presidência — correspondências oficiais",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf",
+    "kind": "Manual oficial",
+    "checkedAt": "2026-09-09"
+  },
+  {
+    "id": "EDGE",
+    "title": "Microsoft — navegação InPrivate",
+    "url": "https://support.microsoft.com/pt-br/microsoft-edge/navegar-inprivate-no-microsoft-edge-cd2c9a48-0bc4-b98e-5e46-ac40c84e27e2",
+    "kind": "Documentação técnica",
+    "checkedAt": "2026-09-09"
+  }
+]

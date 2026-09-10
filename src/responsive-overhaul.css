@@ -1,0 +1,352 @@
+/* Responsividade global do INSS — Técnico do Seguro Social.
+   Este arquivo é carregado por último e corrige densidade, toque, modais,
+   navegação e componentes legados sem redesenhar as telas existentes. */
+
+.app-shell {
+  width: 100%;
+  min-width: 0;
+  min-height: 100dvh;
+}
+
+.app-sidebar {
+  width: 16rem;
+  max-width: calc(100vw - 2.5rem);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  overscroll-behavior: contain;
+}
+
+.app-sidebar-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  border: 0;
+  background: rgba(2, 6, 23, .58);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.app-main,
+.app-content,
+.app-content-inner {
+  width: 100%;
+  min-width: 0;
+}
+
+.app-content {
+  overscroll-behavior: contain;
+}
+
+.app-content-inner {
+  max-width: min(100%, 1680px) !important;
+}
+
+.app-header {
+  min-width: 0;
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.app-header h1 {
+  min-width: 0;
+  max-width: min(70vw, 48rem);
+}
+
+/* Controles utilizáveis por toque. */
+@media (hover: none), (pointer: coarse) {
+  button:not(.react-flow__controls-button),
+  [role="button"],
+  summary,
+  select,
+  input:not([type="checkbox"]):not([type="radio"]),
+  textarea {
+    min-height: 44px;
+  }
+
+  button,
+  [role="button"],
+  summary {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Textos longos nunca forçam a largura da viewport. */
+.app-shell h1,
+.app-shell h2,
+.app-shell h3,
+.app-shell h4,
+.app-shell p,
+.app-shell li,
+.app-shell span,
+.app-shell button,
+.app-shell summary,
+.app-shell td,
+.app-shell th {
+  overflow-wrap: anywhere;
+}
+
+.app-shell img,
+.app-shell svg,
+.app-shell canvas {
+  max-width: 100%;
+}
+
+.app-shell table {
+  min-width: 42rem;
+}
+
+.app-shell .table-scroll,
+.app-shell div:has(> table) {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Regras específicas para smartphone. */
+@media (max-width: 767px) {
+  :root {
+    --elite-radius-xl: 1.1rem;
+    --elite-radius-2xl: 1.35rem;
+  }
+
+  html { font-size: 15px; }
+
+  body {
+    background-attachment: scroll !important;
+    background-image: linear-gradient(180deg, #eff6ff, #f8fafc 20rem, #fff) !important;
+  }
+
+  body::before,
+  body::after {
+    display: none !important;
+  }
+
+  .app-sidebar {
+    width: min(88vw, 20rem) !important;
+    box-shadow: 24px 0 70px rgba(15, 23, 42, .28);
+  }
+
+  .app-sidebar > div > div:first-child {
+    padding: 1rem !important;
+  }
+
+  .app-sidebar nav {
+    padding: .7rem !important;
+    gap: .2rem !important;
+  }
+
+  .app-sidebar nav button {
+    min-height: 2.9rem;
+    padding: .7rem .8rem !important;
+    border-radius: .9rem !important;
+  }
+
+  .app-sidebar nav button span {
+    font-size: .78rem;
+    line-height: 1.25;
+  }
+
+  .app-sidebar nav button svg {
+    width: 1.15rem;
+    height: 1.15rem;
+    flex: 0 0 auto;
+  }
+
+  .app-sidebar > div > div:last-child {
+    padding: .7rem !important;
+  }
+
+  .app-header {
+    height: 3.75rem !important;
+    padding-right: .75rem !important;
+    padding-left: .6rem !important;
+    background: rgba(255,255,255,.94) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+
+  .app-header h1 {
+    max-width: calc(100vw - 8.5rem);
+    font-size: .86rem;
+    line-height: 1.2;
+  }
+
+  .app-header button.lg\:hidden {
+    display: grid;
+    width: 2.65rem;
+    min-height: 2.65rem;
+    place-items: center;
+    padding: 0 !important;
+  }
+
+  .app-content {
+    padding: .7rem !important;
+    overflow-x: hidden;
+  }
+
+  .app-content-inner {
+    max-width: 100% !important;
+  }
+
+  .app-content-inner > div,
+  .app-content-inner > section,
+  .app-content-inner > main {
+    min-width: 0;
+  }
+
+  /* Cards com padding exagerado no desktop. */
+  .app-content [class*="rounded-3xl"][class*="p-8"],
+  .app-content [class*="rounded-3xl"][class*="p-6"],
+  .app-content [class*="rounded-[2rem]"][class*="p-8"],
+  .app-content [class*="rounded-[2rem]"][class*="p-6"] {
+    padding: 1rem !important;
+  }
+
+  .app-content .space-y-8 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 1rem !important;
+  }
+
+  /* Grids legados passam a ocupar a largura disponível. */
+  .app-content .grid-cols-2,
+  .app-content .grid-cols-3,
+  .app-content .grid-cols-4,
+  .app-content .grid-cols-5,
+  .app-content .grid-cols-6,
+  .app-content .md\:grid-cols-2,
+  .app-content .md\:grid-cols-3,
+  .app-content .md\:grid-cols-4,
+  .app-content .lg\:grid-cols-2,
+  .app-content .lg\:grid-cols-3,
+  .app-content .xl\:grid-cols-4 {
+    min-width: 0;
+  }
+
+  /* Botões em grupos deixam de ficar estreitos ou sair da tela. */
+  .app-content .flex.flex-wrap.gap-3 > button,
+  .app-content .flex.flex-wrap.gap-2 > button {
+    max-width: 100%;
+  }
+
+  .app-content button[class*="px-5"][class*="py-3"],
+  .app-content button[class*="px-4"][class*="py-3"] {
+    padding: .72rem .85rem !important;
+    font-size: .76rem !important;
+  }
+
+  /* Simulados: alternativas e barra superior. */
+  .app-content ol,
+  .app-content ul {
+    max-width: 100%;
+  }
+
+  .app-content li.group,
+  .app-content button.group {
+    padding: .85rem !important;
+  }
+
+  .app-content li.group span.text-sm,
+  .app-content button.group span.text-sm {
+    font-size: .78rem !important;
+    line-height: 1.55 !important;
+  }
+
+  /* Campos e selects ficam 100% e sem zoom involuntário do iOS. */
+  .app-content input,
+  .app-content textarea,
+  .app-content select,
+  [role="dialog"] input,
+  [role="dialog"] textarea,
+  [role="dialog"] select {
+    max-width: 100%;
+    font-size: 16px !important;
+  }
+
+  /* Modais em formato de bottom sheet seguro. */
+  [role="dialog"] > div,
+  [data-modal-root="true"] > div,
+  .fixed.inset-0 > div[class*="max-w-"] {
+    width: min(100%, 42rem) !important;
+    max-width: 100% !important;
+    max-height: calc(100dvh - 1rem) !important;
+    margin-top: auto !important;
+    overflow-y: auto !important;
+    border-radius: 1.25rem 1.25rem 0 0 !important;
+    padding: 1rem !important;
+  }
+
+  .fixed.inset-0,
+  [role="dialog"],
+  [data-modal-root="true"] {
+    align-items: flex-end !important;
+    padding: .5rem 0 0 !important;
+  }
+
+  /* Mapa mental e áreas gráficas. */
+  .react-flow,
+  .react-flow__renderer {
+    min-height: 70dvh;
+  }
+
+  /* O efeito glass global é caro e pouco útil no telefone. */
+  .bg-white,
+  .elite-panel,
+  .study-main-panel,
+  .study-subject-card,
+  .study-lab-builder,
+  .study-lab-output {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .shadow-sm,
+  .shadow-md,
+  .shadow-lg,
+  .shadow-xl,
+  .shadow-2xl {
+    box-shadow: 0 10px 32px rgba(15,23,42,.08) !important;
+  }
+
+  /* O assistente flutuante não cobre ações inferiores. */
+  .inss-ai-trigger {
+    right: .75rem !important;
+    bottom: calc(.75rem + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
+
+@media (max-width: 420px) {
+  html { font-size: 14.5px; }
+
+  .app-content { padding: .55rem !important; }
+
+  .app-header h1 { max-width: calc(100vw - 7.7rem); font-size: .8rem; }
+
+  .app-content .grid.sm\:grid-cols-2,
+  .app-content .grid.md\:grid-cols-2,
+  .app-content .grid.lg\:grid-cols-2 {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+/* Tablet: duas colunas quando há espaço real, sem cards esmagados. */
+@media (min-width: 641px) and (max-width: 1023px) {
+  .app-content { padding: 1.1rem !important; }
+  .app-content-inner { max-width: 100% !important; }
+  .app-sidebar { width: min(78vw, 20rem) !important; }
+}
+
+/* Desktop largo: usa o espaço sem alongar demais a leitura. */
+@media (min-width: 1440px) {
+  .app-sidebar { width: 17rem; }
+  .app-content { padding: 2rem 2.5rem !important; }
+}
+
+/* Renderização progressiva de listas longas: melhora rolagem em aparelhos modestos. */
+@supports (content-visibility: auto) {
+  .study-subject-card,
+  .study-library-grid > article,
+  .study-ai-questions > article,
+  .app-content section > article,
+  .app-content .grid > article {
+    content-visibility: auto;
+    contain-intrinsic-size: 1px 320px;
+  }
+}

@@ -1,0 +1,45 @@
+/* Correção forte dos heróis grandes.
+   Esta versão usa seletores escapados das classes Tailwind arbitrárias.
+   O alvo são os cards do Caderno de Erros e da Revisão SRS, que ainda estavam
+   mantendo o conteúdo ancorado embaixo com muito espaço vazio acima. */
+
+@media (min-width: 1024px) {
+  main section.relative.overflow-hidden.rounded-\[2\.5rem\].bg-gradient-to-br.from-slate-950,
+  main section.relative.overflow-hidden.rounded-\[2\.25rem\].bg-gradient-to-br.from-slate-950,
+  main section.relative.overflow-hidden.rounded-\[2\.2rem\].bg-gradient-to-br.from-slate-950 {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+
+  main section.relative.overflow-hidden.rounded-\[2\.5rem\].bg-gradient-to-br.from-slate-950 > div.relative,
+  main section.relative.overflow-hidden.rounded-\[2\.25rem\].bg-gradient-to-br.from-slate-950 > div.relative,
+  main section.relative.overflow-hidden.rounded-\[2\.2rem\].bg-gradient-to-br.from-slate-950 > div.relative {
+    align-items: center !important;
+    align-content: center !important;
+  }
+
+  main section.relative.overflow-hidden.rounded-\[2\.5rem\].bg-gradient-to-br.from-slate-950 h2,
+  main section.relative.overflow-hidden.rounded-\[2\.25rem\].bg-gradient-to-br.from-slate-950 h2,
+  main section.relative.overflow-hidden.rounded-\[2\.2rem\].bg-gradient-to-br.from-slate-950 h2 {
+    margin-top: 0.75rem !important;
+    font-size: clamp(2rem, 2.55vw, 2.8rem) !important;
+    line-height: 1 !important;
+  }
+
+  main section.relative.overflow-hidden.rounded-\[2\.5rem\].bg-gradient-to-br.from-slate-950 h2 + p,
+  main section.relative.overflow-hidden.rounded-\[2\.25rem\].bg-gradient-to-br.from-slate-950 h2 + p,
+  main section.relative.overflow-hidden.rounded-\[2\.2rem\].bg-gradient-to-br.from-slate-950 h2 + p {
+    margin-top: 0.75rem !important;
+  }
+
+  main section.relative.overflow-hidden.rounded-\[2\.5rem\].bg-gradient-to-br.from-slate-950 .mt-6,
+  main section.relative.overflow-hidden.rounded-\[2\.25rem\].bg-gradient-to-br.from-slate-950 .mt-6,
+  main section.relative.overflow-hidden.rounded-\[2\.2rem\].bg-gradient-to-br.from-slate-950 .mt-6 {
+    margin-top: 1rem !important;
+  }
+}

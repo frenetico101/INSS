@@ -1,0 +1,104 @@
+/* Correções de interação após o facelift global.
+   Mantém o visual premium, mas impede que pseudo-camadas decorativas afetem botões, links, controles e modais. */
+
+button,
+a,
+[role="button"],
+input,
+select,
+textarea,
+summary {
+  pointer-events: auto !important;
+}
+
+button[class*="bg-slate-900"]::before,
+button[class*="bg-slate-950"]::before,
+button[class*="from-slate-950"]::before,
+a[class*="bg-slate-900"]::before,
+a[class*="bg-slate-950"]::before,
+a[class*="from-slate-950"]::before,
+[role="button"][class*="bg-slate-900"]::before,
+[role="button"][class*="bg-slate-950"]::before,
+[role="button"][class*="from-slate-950"]::before {
+  content: none !important;
+  display: none !important;
+}
+
+button[class*="bg-slate-900"],
+button[class*="bg-slate-950"],
+button[class*="from-slate-950"],
+a[class*="bg-slate-900"],
+a[class*="bg-slate-950"],
+a[class*="from-slate-950"],
+[role="button"][class*="bg-slate-900"],
+[role="button"][class*="bg-slate-950"],
+[role="button"][class*="from-slate-950"] {
+  isolation: isolate;
+  overflow: visible;
+  position: relative;
+  z-index: 5;
+}
+
+/* Não desative eventos dos filhos dos botões. Em navegadores touch isso pode
+   impedir a síntese do clique quando o toque começa no ícone ou no texto. */
+button > *,
+a > *,
+[role="button"] > * {
+  pointer-events: auto;
+}
+
+button:disabled,
+button[aria-disabled="true"] {
+  cursor: not-allowed !important;
+  opacity: 0.55 !important;
+}
+
+/*
+  Modais reais são identificados explicitamente por data-modal-root.
+  A versão anterior promovia qualquer elemento .fixed.inset-0 e qualquer classe
+  z-50 ao maior z-index possível, o que podia criar camadas invisíveis sobre toda
+  a aplicação em navegadores com toque.
+*/
+[data-modal-root="true"] {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+  min-height: 100dvh !important;
+  z-index: 100000 !important;
+  transform: none !important;
+  contain: none !important;
+  isolation: isolate !important;
+  pointer-events: auto !important;
+}
+
+body:has([data-modal-root="true"]) {
+  overflow: hidden !important;
+}
+
+body:has([data-modal-root="true"]) [class*="rounded-"][class*="border"] {
+  transform: none !important;
+}
+
+/* Remove o transform amplo dos cards em qualquer dispositivo. */
+[class*="rounded-"][class*="border"][class*="bg-white"]:hover,
+[class*="rounded-"][class*="border"][class*="bg-slate-50"]:hover {
+  transform: none !important;
+}
+
+/* Impede que pseudo-elementos decorativos de painéis escuros recebam prioridade sobre conteúdo/modal. */
+[class*="from-slate-950"]::before,
+[class*="bg-slate-950"]::before,
+[class*="bg-slate-900"]::before {
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+/* Evita problemas de toque no mobile. */
+@media (hover: none) {
+  [class*="rounded-"][class*="border"][class*="bg-white"]:hover,
+  [class*="rounded-"][class*="border"][class*="bg-slate-50"]:hover {
+    transform: none !important;
+  }
+}

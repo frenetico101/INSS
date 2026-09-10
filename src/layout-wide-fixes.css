@@ -1,0 +1,82 @@
+/* Correções de largura real para desktop.
+   O problema principal era o wrapper global max-w-4xl e, no conteúdo estratégico,
+   uma grade de duas colunas mesmo quando só havia uma disciplina selecionada. */
+
+@media (min-width: 1024px) {
+  main > div[class*="overflow-y-auto"] > div.max-w-4xl {
+    width: 100% !important;
+    max-width: min(100%, 1540px) !important;
+  }
+
+  main > div[class*="overflow-y-auto"] {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  main > div[class*="overflow-y-auto"] > div.max-w-4xl {
+    max-width: min(100%, 1680px) !important;
+  }
+
+  main > div[class*="overflow-y-auto"] {
+    padding-left: 2.5rem !important;
+    padding-right: 2.5rem !important;
+  }
+}
+
+/* Conteúdo Estratégico: quando uma disciplina é aberta, a coluna única deve usar
+   todo o espaço. Antes o card ficava preso à metade esquerda da tela. */
+main section.grid.grid-cols-1.gap-8[class*="lg:grid-cols-2"] {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+main section.grid.grid-cols-1.gap-8[class*="lg:grid-cols-2"] > div {
+  width: 100% !important;
+}
+
+/* Cards internos da teoria rápida: colunas fluidas, com largura mínima maior para
+   evitar texto espremido em blocos estreitos. */
+main details .mt-3.grid.grid-cols-1.gap-3[class*="md:grid-cols-2"] {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)) !important;
+}
+
+main details .mt-3.grid.grid-cols-1.gap-3[class*="md:grid-cols-2"] > div {
+  min-width: 0;
+}
+
+main details p,
+main li.group span.text-sm,
+main article p.text-xs,
+main article p.text-sm {
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 1024px) {
+  main li.group {
+    padding: 1.25rem !important;
+  }
+
+  main li.group span.text-sm {
+    font-size: 0.98rem !important;
+    line-height: 1.85 !important;
+  }
+
+  main details p.text-xs {
+    font-size: 0.9rem !important;
+    line-height: 1.85 !important;
+  }
+}
+
+/* Heróis do cronograma e do caderno: remove a sensação de cartão gigante vazio
+   em telas largas, mantendo o visual premium. */
+@media (min-width: 1024px) {
+  main section[class*="from-slate-950"][class*="to-blue"] {
+    padding-top: 2.25rem !important;
+    padding-bottom: 2.25rem !important;
+  }
+
+  main section[class*="from-slate-950"] > div[class*="grid"] {
+    align-items: center !important;
+  }
+}
