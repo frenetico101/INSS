@@ -2115,49 +2115,6 @@ export const LAW_DRY_RUN:LawDryRunItem[] = [
     "studyUse": "Leia, resolva uma questão e revise o fundamento após conferir o gabarito."
   },
   {
-    "id": "ATENDIMENTO",
-    "axis": "Previdenciário",
-    "title": "Lei 13.460/2017 — direitos do usuário de serviços públicos",
-    "sourceName": "Lei 13.460/2017 — direitos do usuário de serviços públicos",
-    "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
-    "priority": "ALTA",
-    "whyItMatters": "Fundamento do programa de referência de 2022. Leia o texto atualizado e as condições de aplicação.",
-    "mustKnow": [
-      "A prestação adequada envolve respeito, acessibilidade e linguagem compreensível, favorecendo acesso efetivo a direitos.",
-      "A ordem e as prioridades devem seguir critérios legais, com igualdade de tratamento.",
-      "A prevenção exige examinar organização, condições de trabalho e adequação ergonômica."
-    ],
-    "articleFocus": [
-      {
-        "label": "Servidor e desenvolvimento social",
-        "article": "Lei 13.460/2017, arts. 4º e 5º",
-        "studyCommand": "O papel social se concretiza no atendimento adequado e na redução de barreiras, sem dispensar os requisitos legais de concessão.",
-        "bankTrap": "Não confundir a regra com as exceções.",
-        "activeRecall": "Um cidadão tem dificuldade para compreender a exigência e precisa de orientação acessível."
-      },
-      {
-        "label": "Igualdade no atendimento",
-        "article": "Lei 13.460/2017, art. 5º",
-        "studyCommand": "A impessoalidade convive com prioridades legais. Igualdade não significa ignorar deficiência, idade e outras condições protegidas.",
-        "bankTrap": "Não confundir a regra com as exceções.",
-        "activeRecall": "Uma chefia pede prioridade informal para conhecidos, fora das hipóteses legais."
-      },
-      {
-        "label": "Qualidade de vida e organização do trabalho",
-        "article": "NR-17: ergonomia e organização do trabalho",
-        "studyCommand": "O tema envolve condições físicas e organização do trabalho. A abordagem deve evitar culpar individualmente o trabalhador e considerar medidas compatíveis com a atividade.",
-        "bankTrap": "Não confundir a regra com as exceções.",
-        "activeRecall": "Uma equipe passa longos períodos em atendimento digital e relata sobrecarga."
-      }
-    ],
-    "confusionPairs": [
-      "Servidor e desenvolvimento social",
-      "Igualdade no atendimento",
-      "Qualidade de vida e organização do trabalho"
-    ],
-    "studyUse": "Leia, resolva uma questão e revise o fundamento após conferir o gabarito."
-  },
-  {
     "id": "D1171",
     "axis": "Conhecimentos básicos",
     "title": "Decreto 1.171/1994 — Ética do servidor",
