@@ -1,0 +1,15 @@
+{
+  "policyVersion": "2026-09-14-cebraspe-frequency-v1",
+  "inputBases": 390,
+  "outputBases": 387,
+  "removedBases": 3,
+  "removedTopics": [
+    "Servidor e desenvolvimento social",
+    "Igualdade no atendimento",
+    "Qualidade de vida e organização do trabalho"
+  ],
+  "runtimeVersionsBefore": 1170,
+  "runtimeVersionsAfter": 1161,
+  "runtimeVersionsRemoved": 9,
+  "reversible": true
+}

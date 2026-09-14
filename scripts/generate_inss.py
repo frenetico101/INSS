@@ -7,12 +7,16 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts/authoring'))
 import knowledge,specific_extra,general_law,language_it,logic,coverage_extra
 from sources import SOURCES,CATEGORIES
-ITEMS=knowledge.ITEMS
+from apply_cebraspe_frequency_filter import apply_frequency_filter
+RAW_ITEMS=knowledge.ITEMS
+ITEMS,FREQUENCY_FILTER_LOG=apply_frequency_filter(RAW_ITEMS)
 OUT=ROOT/'src/data'
 DOCS=ROOT/'docs'
 DOCS.mkdir(exist_ok=True)
+dump_filter_log_path=DOCS/'cebraspe-frequency-filter-log.json'
 def dump(path,value):
     path.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+dump(dump_filter_log_path,FREQUENCY_FILTER_LOG)
 def export(path,name,value,typ=''):
     path.write_text('export const '+name+((': '+typ) if typ else '')+' = '+json.dumps(value,ensure_ascii=False,indent=2)+';\n',encoding='utf8')
 def ident(item):

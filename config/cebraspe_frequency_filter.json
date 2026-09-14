@@ -1,0 +1,53 @@
+{
+  "policyVersion": "2026-09-14-cebraspe-frequency-v1",
+  "scope": "Pré-edital INSS Técnico do Seguro Social; Cebraspe/CESPE",
+  "principle": "Remover apenas objetos com ausência observada em todas as aplicações elegíveis e evidência suficiente; em caso de dúvida, manter ou despriorizar.",
+  "thresholds": {
+    "never": "0 itens em todas as aplicações elegíveis, com pelo menos 2 aplicações",
+    "rare": "1 item total, pelo menos 4 aplicações elegíveis, presença em <=25% e <1% dos itens elegíveis; apenas despriorizar",
+    "retain": ">=2 itens, presença em >=40% das aplicações, tema estrutural/normativo ou tema novo",
+    "newPreEdital": "não excluir por frequência zero antes de existir prova elegível"
+  },
+  "disabledTopics": [
+    {
+      "topic": "Servidor e desenvolvimento social",
+      "editalObject": "Servidor público como agente de desenvolvimento social",
+      "reason": "0 incidências observadas nas duas aplicações elegíveis do programa de 2022 (prova principal e reaplicação de Guarulhos).",
+      "eligibleApplications": 2,
+      "mappedItems": 0,
+      "action": "disable_runtime_reversible"
+    },
+    {
+      "topic": "Igualdade no atendimento",
+      "editalObject": "Servidor público como agente de desenvolvimento social",
+      "reason": "Núcleo autoral operacionaliza o mesmo objeto do edital; 0 incidências observadas nas duas aplicações elegíveis de 2022.",
+      "eligibleApplications": 2,
+      "mappedItems": 0,
+      "action": "disable_runtime_reversible"
+    },
+    {
+      "topic": "Qualidade de vida e organização do trabalho",
+      "editalObject": "Saúde e qualidade de vida no serviço público",
+      "reason": "0 incidências observadas nas duas aplicações elegíveis do programa de 2022 (prova principal e reaplicação de Guarulhos).",
+      "eligibleApplications": 2,
+      "mappedItems": 0,
+      "action": "disable_runtime_reversible"
+    }
+  ],
+  "mustRetainExamples": [
+    "Talidomida",
+    "Seringueiros",
+    "Ex-combatente",
+    "Hemodiálise de Caruaru",
+    "Césio-137",
+    "Anistiado político",
+    "Hanseníase",
+    "Zika"
+  ],
+  "safeguards": [
+    "O próximo edital oficial prevalece sobre esta política.",
+    "Tópico explicitamente reinserido no novo edital deve ser reativado, mesmo com frequência histórica zero.",
+    "Normas integrais do edital não podem ser classificadas como não cobradas apenas porque a questão não cita o número da norma.",
+    "2003 e 2008 não são usados para inferir zero em microtópicos sem mapeamento integral confiável."
+  ]
+}

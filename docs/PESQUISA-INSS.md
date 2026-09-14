@@ -89,10 +89,19 @@ As disciplinas decorrem do [programa do edital de 2022](https://cdn.cebraspe.org
 | 19. Lei de benefícios | Trilha integrada de prestações, segurados e dependentes | Lei 8.213/1991 |
 | 20. Regulamento da Previdência | Regras operacionais e conexão com a lei | Decreto 3.048/1999 |
 | 21. IN 128/2022 | Procedimento, prova, exigências e melhor benefício | IN 128 e alterações de 2024–2026 |
-| 22. Servidor e desenvolvimento social | Atendimento, igualdade e acesso a direitos | Lei 13.460; bases institucionais |
-| 23. Saúde e qualidade de vida no trabalho | Organização das tarefas e ergonomia | NR-17; boas práticas de trabalho |
+| 22. Servidor e desenvolvimento social — **DESATIVADO NO RUNTIME (14/09/2026)** | 0 incidências em 2 aplicações elegíveis de 2022; conteúdo-fonte preservado para possível reativação | Lei 13.460; bases institucionais |
+| 23. Saúde e qualidade de vida no trabalho — **DESATIVADO NO RUNTIME (14/09/2026)** | 0 incidências em 2 aplicações elegíveis de 2022; conteúdo-fonte preservado para possível reativação | NR-17; boas práticas de trabalho |
 
 Essa correspondência é editorial: os nomes curtos organizam o estudo e não substituem a redação integral dos objetos de avaliação. A [Constituição](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), as leis [8.212](https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm) e [8.213](https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm), o [RPS](https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm) e a [LOAS](https://www.planalto.gov.br/ccivil_03/leis/l8742.htm) devem ser lidos em conjunto com os tópicos.
+
+## Filtro de incidência Cebraspe aplicado em 14/09/2026
+
+A revisão histórica foi deliberadamente conservadora. O sistema não removeu tópicos apenas porque parecem exóticos ou porque apareceram poucas vezes. As oito pensões/indenizações especiais do programa de 2022 foram mantidas: na reaplicação de Guarulhos, todas as oito foram cobradas em sequência, o que inviabiliza tratá-las como descartáveis.
+
+Foram desativados do runtime somente três núcleos autorais que operacionalizavam dois objetos expressos no edital de 2022 e que não tiveram item mapeável em nenhuma das duas aplicações elegíveis daquele programa: **Servidor público como agente de desenvolvimento social** e **Saúde e qualidade de vida no serviço público**. A remoção é reversível e ocorre na geração; os núcleos permanecem em `scripts/authoring/specific_extra.py`.
+
+A regra para o próximo edital é superior à estatística histórica: se qualquer tópico desativado reaparecer expressamente, ele deve ser reativado. Tópicos novos não serão chamados de raros antes de existir prova elegível.
+
 
 ## 5. Atualizações que impedem reutilizar gabaritos antigos sem revisão
 

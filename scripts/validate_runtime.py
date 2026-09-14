@@ -14,7 +14,7 @@ import api.index as api
 import iniciar
 
 assert len(api.INSS_CATALOG['subjects']) == 7
-assert sum(map(len, api.INSS_EDITAL_STRUCTURE.values())) == 390
+assert sum(map(len, api.INSS_EDITAL_STRUCTURE.values())) == 387
 assert api.find_related_edital_items('Período de graça', 'PREVIDENCIARIO')
 try:
     api.normalize_user_progress({'contestId': 'outro'})
@@ -72,7 +72,7 @@ try:
     for asset in assets:
         assert request(asset.decode())[0] == 200
     status, _, report = request('/pesquisa.html')
-    assert status == 200 and '1.170'.encode() in report and b'Cat' in report
+    assert status == 200 and '1.161'.encode() in report and b'Cat' in report
     assert request('/icon.svg')[0] == 200
     with patch.object(api, 'DB_URL', ''), patch.object(api, 'APP_SECRET', ''), patch.object(api.psycopg2, 'connect', side_effect=AssertionError('Conexão externa proibida neste teste')):
         status, _, body = request('/api/cloud?action=health')
