@@ -1,8 +1,13 @@
 # INSS — Técnico do Seguro Social
 
-Sistema completo de estudo com **390 questões-base**, **1.170 versões comentadas** nos padrões Cebraspe, FCC e FGV, **12 simulados**, sete disciplinas, revisões, flashcards, notas, mapas mentais e planejamento.
+Sistema completo de estudo com **387 questões-base**, **1.161 versões comentadas** nos padrões Cebraspe, FCC e FGV, **12 simulados**, sete disciplinas, revisões, flashcards, notas, mapas mentais e planejamento.
 
 Pesquisa de referência concluída em **09/09/2026**. Empacotamento em **10/09/2026**. Cebraspe, FCC e FGV são hipóteses de preparação; não há banca futura confirmada neste material. Leia `docs/PESQUISA-INSS.html` para consultar o relatório completo e suas fontes.
+
+## Filtro histórico Cebraspe (pré-edital, 14/09/2026)
+
+O gerador aplica `config/cebraspe_frequency_filter.json` antes de criar o runtime. A análise comparou editais e provas do INSS/CESPE-Cebraspe e desativou de forma **reversível** apenas três núcleos autorais ligados a dois objetos do edital de 2022 que tiveram 0 incidências nas duas aplicações elegíveis de 2022: `Servidor e desenvolvimento social`, `Igualdade no atendimento` e `Qualidade de vida e organização do trabalho`. O conteúdo-fonte permanece em `scripts/authoring/`; portanto, quando sair um novo edital, qualquer tópico reinserido pode ser reativado sem perda do material. Assuntos específicos como as pensões/indenizações especiais foram mantidos porque houve cobrança real, inclusive de todos os oito subitens na reaplicação de Guarulhos.
+
 
 ## Começar a estudar
 
@@ -19,7 +24,7 @@ Se a porta estiver ocupada, use `python iniciar.py --port 8081`. Para iniciar se
 
 ## O que está incluído
 
-- 390 núcleos, cada um com três versões vinculadas; comparação liberada após responder ou entregar o simulado.
+- 387 núcleos, cada um com três versões vinculadas; comparação liberada após responder ou entregar o simulado.
 - Cebraspe: quatro simulados de 120 itens, 50 básicos + 70 específicos, 210 minutos e pontuação +1/−1/0.
 - FCC: quatro simulados pedagógicos de 60 itens A–E e 240 minutos.
 - FGV: quatro simulados pedagógicos de 70 itens A–E e 210 minutos, incluindo afirmativas e sequências V/F.
